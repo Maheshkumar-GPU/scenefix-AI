@@ -1,0 +1,27 @@
+{
+  "project_name": "SceneFix AI",
+  "version": "1.0.0",
+  "features": [
+    "text_to_image",
+    "object_removal",
+    "object_editing",
+    "version_history",
+    "scene_memory"
+  ],
+  "models": {
+    "llm": "mistral",
+    "image_model": "stable-diffusion-v1-5",
+    "object_detection": "yolov8"
+  },
+  "storage": {
+    "generated_folder": "generated/",
+    "memory_file": "memory.json"
+  },
+  "frontend": {
+    "framework": "React",
+    "build_tool": "Vite"
+  },
+  "backend": {
+    "framework": "FastAPI"
+  }
+}
